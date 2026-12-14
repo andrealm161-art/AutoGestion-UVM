@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "862074009984",
+    "project_id": "autogestion-uvm",
+    "storage_bucket": "autogestion-uvm.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:862074009984:android:4e4ae1fe2b795b2f01a965",
+        "android_client_info": {
+          "package_name": "com.example.autogestion"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDbIBO7W7mCpQex0EDBsAMXgabsq1o9gIc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
